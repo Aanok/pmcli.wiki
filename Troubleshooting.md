@@ -1,7 +1,7 @@
 ## `certificate verify failed` errors
 First, please make sure your server is running and is accessible through a regular web interface from the same address you use in PMCLI.
 
-### `Hostname mismatch`
+### `Hostname mismatch` or `IP address mismatch`
 Set `require_hostname_validation = false`.
 
 ### Other errors
