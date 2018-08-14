@@ -9,7 +9,7 @@ There is currently an open [issue](https://github.com/Aanok/pmcli/issues/1) abou
 
 
 ### `self signed certificate`
-The clean solution to this is to import your self-signed certificate into your store of trusted certificates, in PEM format. In Arch, this is located in `/etc/ca-certificates/extracted/cadir/` and will then require a symlink in `/etc/ssl/certs/`.
+The clean solution to this is to import your self-signed certificate into your store of trusted certificates.
 
 Otherwise, see the next paragraph.
 
