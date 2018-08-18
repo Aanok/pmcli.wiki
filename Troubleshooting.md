@@ -3,11 +3,6 @@
 ### `Hostname mismatch` or `IP address mismatch`
 Amend your certificate if possible or set `require_hostname_validation = false`.
 
-
-### `unable to get local issuer certificate`
-There is currently an open [issue](https://github.com/Aanok/pmcli/issues/1) about this.
-
-
 ### `self signed certificate`
 The clean solution to this is to import your self-signed certificate into your store of trusted certificates.
 
