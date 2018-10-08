@@ -3,3 +3,4 @@ By default, mpv doesn't offer a key bind to toggle playlist looping. Consider ad
 ```
 $your_keybind cycle-values options/loop-playlist inf no
 ```
+See the [reference](https://mpv.io/manual/master/#input-conf) for more information.
